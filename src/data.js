@@ -28,7 +28,7 @@ export const projects = [
     image: "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?q=80&w=800&auto=format&fit=crop",
     tech: ["JavaScript", "HTML5 Canvas", "Math Logic", "CSS Grid"],
     github: "https://github.com/praveenaelligari",
-    demo: "#",
+    demo: "https://calculator-frontend-project1.netlify.app",
     featured: false,
     color: "#34d399"
   },
@@ -39,7 +39,7 @@ export const projects = [
     image: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=800&auto=format&fit=crop",
     tech: ["JavaScript", "Web Speech API", "CSS Variables", "LocalStorage"],
     github: "https://github.com/praveenaelligari",
-    demo: "#",
+    demo: "https://to-do-list-project78.netlify.app",
     featured: false,
     color: "#fb923c"
   },
@@ -50,7 +50,7 @@ export const projects = [
     image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop",
     tech: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
     github: "https://github.com/praveenaelligari",
-    demo: "#",
+    demo: "https://restaurant-project78.netlify.app",
     featured: false,
     color: "#f472b6"
   }
@@ -60,9 +60,9 @@ export const experience = [
   {
     type: "work",
     date: "2024",
-    title: "Web Development Intern",
-    company: "Rveiya Dynamics Private Limited",
-    description: "Completed a three-month internship in Web Development, building responsive UIs and working with REST APIs.",
+    title: "Full Stack Web Development Intern",
+    company: "Tap Academy",
+    description: "Completed an intensive internship focusing on full-stack Java development, building high-performance web applications using modern UI technologies and REST APIs.",
     icon: "fa-briefcase"
   },
   {
