@@ -441,6 +441,9 @@ body {
   transition: var(--transition);
   backdrop-filter: blur(10px);
   box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
 .project-card:hover {
   transform: translateY(-8px);
@@ -450,6 +453,7 @@ body {
 .project-img-wrap {
   position: relative;
   height: 210px;
+  flex-shrink: 0;
   overflow: hidden;
   background: var(--bg3);
 }
@@ -487,7 +491,12 @@ body {
   transition: var(--transition);
 }
 .overlay-btn:hover { transform: scale(1.05); opacity: 0.9; }
-.project-body { padding: 22px 24px 24px; }
+.project-body { 
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
 .project-badge {
   display: inline-block;
   background: linear-gradient(135deg, rgba(99,102,241,0.2), rgba(139,92,246,0.2));
@@ -503,7 +512,7 @@ body {
 }
 .project-title { font-size: 1.2rem; font-weight: 800; margin-bottom: 10px; font-family: 'Space Grotesk', sans-serif; }
 .project-desc { font-size: 0.88rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 18px; }
-.project-tech { display: flex; flex-wrap: wrap; gap: 7px; }
+.project-tech { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; }
 .tech-chip {
   padding: 4px 12px;
   border-radius: 50px;

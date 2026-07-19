@@ -6,7 +6,7 @@ export const projects = [
     image: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800&auto=format&fit=crop",
     tech: ["React.js", "Vite", "CSS3", "LocalStorage", "Lazy Loading"],
     github: "https://github.com/praveenaelligari/Travel-guide",
-    demo: "https://github.com/praveenaelligari/Travel-guide",
+    demo: "https://travel-guide12.netlify.app/",
     featured: true,
     color: "#38bdf8"
   },
@@ -16,13 +16,24 @@ export const projects = [
     description: "A production-ready React e-commerce platform with product catalog, cart management, quantity controls, user authentication, checkout flow, order success and a help/support centre.",
     image: "https://images.unsplash.com/photo-1557821552-17105176677c?q=80&w=800&auto=format&fit=crop",
     tech: ["React.js", "React Router", "Context API", "CSS3", "Responsive"],
-    github: "https://github.com/praveenaelligari",
-    demo: "#",
+    github: "https://github.com/praveenaelligari/E-commerce-app",
+    demo: "https://ecommerce-app-78.netlify.app",
     featured: true,
     color: "#a78bfa"
   },
   {
     id: 3,
+    title: "FitLife Gym Website",
+    description: "A premium, fully responsive React gym website featuring smooth Framer Motion animations, a custom BMI calculator, classes schedules, interactive plans, and validated contact forms.",
+    image: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800&auto=format&fit=crop",
+    tech: ["React.js", "Vite", "Tailwind CSS", "Framer Motion", "React Router"],
+    github: "https://github.com/praveenaelligari",
+    demo: "#",
+    featured: true,
+    color: "#ef4444"
+  },
+  {
+    id: 4,
     title: "Graphing Pro Calculator",
     description: "A professional mathematical tool with a high-performance Canvas graphing engine, history tracking, and a clean mobile-inspired UI for complex calculations.",
     image: "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?q=80&w=800&auto=format&fit=crop",
@@ -33,7 +44,7 @@ export const projects = [
     color: "#34d399"
   },
   {
-    id: 4,
+    id: 5,
     title: "AI-Powered To-Do Dashboard",
     description: "A smart task manager with Web Speech API for voice dictation, priority tagging, dark mode, and localStorage persistence for seamless daily productivity.",
     image: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=800&auto=format&fit=crop",
@@ -44,7 +55,7 @@ export const projects = [
     color: "#fb923c"
   },
   {
-    id: 5,
+    id: 6,
     title: "The Gourmet Terrace",
     description: "A frontend restaurant web app with interactive multi-page layout, menu filtering by category, dark mode toggle, and smooth animated UI components.",
     image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop",
@@ -59,10 +70,10 @@ export const projects = [
 export const experience = [
   {
     type: "work",
-    date: "2024",
+    date: "2025 - 2026",
     title: "Full Stack Web Development Intern",
     company: "Tap Academy",
-    description: "Completed an intensive internship focusing on full-stack Java development, building high-performance web applications using modern UI technologies and REST APIs.",
+    description: "Completed an intensive 6 months internship, focusing on full-stack Java development, building high-performanced web applications using modern UI technologies and REST APIs.",
     icon: "fa-briefcase"
   },
   {
