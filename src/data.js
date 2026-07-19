@@ -27,8 +27,8 @@ export const projects = [
     description: "A premium, fully responsive React gym website featuring smooth Framer Motion animations, a custom BMI calculator, classes schedules, interactive plans, and validated contact forms.",
     image: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800&auto=format&fit=crop",
     tech: ["React.js", "Vite", "Tailwind CSS", "Framer Motion", "React Router"],
-    github: "https://github.com/praveenaelligari",
-    demo: "#",
+    github: "https://github.com/praveenaelligari/gym-website",
+    demo: "https://gym-website-78.netlify.app",
     featured: true,
     color: "#ef4444"
   },
