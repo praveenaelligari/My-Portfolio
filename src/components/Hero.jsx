@@ -67,7 +67,7 @@ export default function Hero() {
           <div className="stat-divider" />
           <div className="stat"><span className="stat-num">8.66</span><span className="stat-label">CGPA</span></div>
           <div className="stat-divider" />
-          <div className="stat"><span className="stat-num">3</span><span className="stat-label">Months Intern</span></div>
+          <div className="stat"><span className="stat-num">6</span><span className="stat-label">Months Intern</span></div>
         </div>
 
         <div className="hero-cta">
